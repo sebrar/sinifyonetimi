@@ -3567,11 +3567,11 @@
     // Soru metinleri ve seçenekler Google Forms'taki anketle aynıdır. Burada bir
     // soruyu değiştirirseniz kod.gs içindeki listeyi de aynı biçimde değiştirin.
     // =========================================================================
-    const ANKET_BASLIK = "Genç Yetişkinlerde Afet Risk Algısı ile Bireysel Afet Dirençliliği Arasındaki İlişkinin İncelenmesi";
-    const ANKET_ACIKLAMA = ["Sayın Katılımcı,", "Bu form, genç yetişkinlerde afet risk algısı ile bireysel afet dirençliliği arasındaki ilişkiyi belirlemek amacıyla hazırlanmıştır. Formun doldurulması yaklaşık 10-15 dakika sürmektedir. Formda kimliğinizi belirleyecek herhangi bir bilgi istenmemektedir. Vereceğiniz yanıtlar yalnızca bilimsel amaçla kullanılacak ve gizli tutulacaktır. Araştırmaya katılım gönüllülük esasına dayanmaktadır; formu istediğiniz an doldurmayı bırakabilirsiniz. Katılımınız için teşekkür ederiz."];
+    const ANKET_BASLIK = "Anket";
+    const ANKET_ACIKLAMA = ["Sayın Katılımcı,", "Bu form, bir akademik çalışma için hazırlanmıştır. Vereceğiniz yanıtlar yalnızca bilimsel amaçla kullanılacak ve gizli tutulacaktır. Katılımınız için teşekkür ederiz."];
     const ANKET_SAYFALARI = [
       {"baslik": "", "aciklama": "", "sorular": [
-        {"soru": "Yukarıdaki açıklamayı okudum. Araştırmaya gönüllü olarak katılmayı kabul ediyorum.", "secenekler": ["Kabul ediyorum", "Kabul etmiyorum"]}
+        {"soru": "Araştırmaya gönüllü olarak katılmayı kabul ediyorum.", "secenekler": ["Kabul ediyorum"]}
       ]},
       {"baslik": "BÖLÜM 1. TANITICI BİLGİ FORMU", "aciklama": "", "sorular": [
         {"soru": "Yaşınız", "sayi": [15, 99]},
@@ -3680,10 +3680,10 @@
       document.getElementById(`survey-root`).innerHTML = `
         <div>
           <h1 class="title">Sınıf Yönetimi deneme sınavına hoş geldiniz</h1>
-          <p class="standfirst">Başlamak için öğrenci numaranızı yazın.</p>
+          <p class="standfirst">Başlamak için öğrenci numaranızı ya da belirlediğiniz numarayı yazın.</p>
         </div>
         <form class="figure-card survey-login" id="login-form" novalidate>
-          <label for="login-no">Öğrenci numaranız</label>
+          <label for="login-no">Öğrenci numaranız veya unutmayacağınız herhangi bir numara</label>
           <input class="survey-num wide" id="login-no" type="text" inputmode="numeric" maxlength="12" autocomplete="off" aria-describedby="login-error">
           <p class="survey-err" id="login-error" role="alert" hidden></p>
           <button type="submit" class="btn btn-primary" id="login-next">Devam Et</button>
